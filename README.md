@@ -1,2 +1,2 @@
 # wx-word-chain
-A word chain game for WeChat Mini Program
+微信小程序中的单词接龙小游戏
